@@ -1,0 +1,5 @@
+label,subject,body,from
+phish,"Verify your account now","<html>Please <a href='http://123.45.67.89/login'>click here</a> to verify</html>","no-reply@fakebank.com"
+legit,"Team meeting","Hi team, meeting at 3pm in conference room.","boss@company.com"
+phish,"Password expired","Your password has expired. Reset: http://tinyurl.com/bad","it-support@fakecorp.com"
+legit,"Invoice for April","Please find attached invoice (PDF).","billing@vendor.com"
